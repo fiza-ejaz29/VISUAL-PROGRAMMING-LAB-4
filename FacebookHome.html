@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Facebook - Home</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:linear-gradient(to right,#e4ace9,#fce4ec);
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    background:rgb(174, 99, 191);
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.logo{
+    color:#63366a;
+    font-weight:bold;
+    font-size:28px;
+}
+
+.search-bar{
+    border-radius:20px;
+    border:1px solid #ddd;
+    padding:8px 15px;
+}
+
+/* SIDEBAR */
+.sidebar{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.sidebar p{
+    padding:8px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.sidebar p:hover{
+    background:#f3d5f7;
+}
+
+/* STORIES */
+.story{
+    height:160px;
+    border-radius:25px;
+    background:linear-gradient(to bottom,#905f98,#dea0e8);
+    display:flex;
+    align-items:flex-end;
+    padding:15px;
+    color:white;
+    font-weight:600;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.story:hover{
+    transform:translateY(-5px);
+}
+
+/* POST BOX */
+.post-box{
+    background:white;
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.post-box input{
+    border-radius:20px;
+    padding:10px;
+}
+
+.btn-purple{
+    background:#905f98;
+    border:none;
+    border-radius:15px;
+    font-weight:600;
+    color:white;
+}
+
+.btn-purple:hover{
+    background:#dea0e8;
+    color:#333;
+}
+
+/* POSTS */
+.post{
+    background:white;
+    border-radius:25px;
+    padding:20px;
+    margin-top:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.post h6{
+    color:#63366a;
+    font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar px-4">
+    <span class="logo">facebook</span>
+    <input class="form-control w-25 ms-4 search-bar" placeholder="Search Facebook">
+</nav>
+
+<div class="container mt-4">
+<div class="row">
+
+<!-- LEFT SIDEBAR -->
+<div class="col-md-3">
+    <div class="sidebar">
+        <p>👤 Your Profile</p>
+        <p>👥 Friends</p>
+        <p>📰 Feeds</p>
+        <p>📅 Events</p>
+        <p>💬 Messages</p>
+    </div>
+</div>
+
+<!-- MIDDLE CONTENT -->
+<div class="col-md-6">
+
+    <!--- Stories -->
+    <div class="d-flex gap-3 mb-4">
+        <div class="story flex-fill">Your Story</div>
+        <div class="story flex-fill">Friend Story</div>
+        <div class="story flex-fill">Friend Story</div>
+    </div>
+
+    <!-- Create POST -->
+    <div class="post-box">
+        <h6 class="mb-3" style="color:#63366a;">Create Post</h6>
+        <input class="form-control mb-3" placeholder="What's on your mind?">
+        <button class="btn btn-purple">Post</button>
+    </div>
+
+    <!-- Sample POST -->
+    <div class="post">
+        <h6>Sarah Khan</h6>
+        <p>Love this new purple theme </p>
+    </div>
+
+</div>
+
+<!-- RIGHT SIDEBAR -->
+<div class="col-md-3">
+    <div class="sidebar">
+        <h6 style="color:#63366a;">Contacts</h6>
+        <p>Ali</p>
+        <p>Ayesha</p>
+        <p>Hassan</p>
+        <p>Fatima</p>
+    </div>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
